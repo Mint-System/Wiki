@@ -14,7 +14,7 @@ Arbeitsschritte:
 - Neue Revisionen mit Odoo Build erstellen
 
 ```bash
-revision="20261112"
+revision="20261123"
 
 # Create revisions
 while IFS= read -r version; do
@@ -30,12 +30,12 @@ done < <(task list-versions | sed '/13.0/d' | sed '/14.0/d')
 - Dokumentationen mit Odoo Revisionen aktualisieren
 
 ```bash
-OLD="20261102"
-NEW="20261112"
+OLD="20261112"
+NEW="20261123"
 
 sed -i "s/$OLD/$NEW/g" ~/Odoo-Build/images/odoo/README.md
 sed -i "s/$OLD/$NEW/g" ~/Kubernetes-Build/task
-sed -i "s/$OLD/$NEW/g" ~/Kubernetes-Build/test_values/knd/odoo.yaml
+sed -i "s/$OLD/$NEW/g" ~/Kubernetes-Build/test_gitops/knd/default/odoo/values.yaml
 ```
 
 - Dokumentation der Odoo Revisionen mit `task update-revisions-doc` generieren
