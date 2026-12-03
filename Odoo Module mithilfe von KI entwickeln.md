@@ -21,7 +21,7 @@ Nun wie sieht das konkret aus. Eine Ergänzung zu den genannten Beispielen:
 
 - Für die Entwicklung von Odoo Modulen erstellen wir Spezifikationen und übergeben die Implementation dem Agenten
 - Für die Datenmigration lassen wir sog. Jupyter-Notebooks generieren und erhalten damit ausführbare Programme
-- Anhand unseres Snippet-Katalog kann KI die Odoo Oberfläche , Berichte und Dashboards anpassen
+- Anhand unseres Snippet-Katalog kann KI die Odoo Oberfläche, Berichte und Dashboards anpassen
 
 In unseren KI-gestützten Enwicklungsprozess lösen wir Probleme, die viele KI-Modelle ausser acht lassen:
 
