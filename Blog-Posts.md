@@ -6,6 +6,7 @@ draft: false
 
 Hier entstehen neue Blog-Posts:
 
+- [[Odoo Module mithilfe von KI entwickeln]]
 - [[Unser Agenten-Setup und LLM-Workflow]]
 - [[Odoo Website Apps mit KI entwickeln]]
 - [[Odoo und Data Science]]
@@ -42,3 +43,4 @@ Hier entstehen neue Blog-Posts:
 - [[Der eigene Messenger für ihre Schule]]
 - [[Odoo Customizing ohne unvorhergesehene Upgradekosten]]
 - [[Spam reduzieren mit SPF, DKIM und DMARC]]
+
