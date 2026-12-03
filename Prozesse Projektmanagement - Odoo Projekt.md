@@ -25,9 +25,8 @@ Beispiel: Aus "Odoo Mint System GmbH" wird "project+mint-system@mint-system.ch"
 Arbeitsschritte:
 
 - Öffnen Projekt
-- Erstellen Aufgaben
-	- Koordination Odoo Upgrade
-	- Upgrade Odoo XX.0
+- Erstellen Aufgaben "Projektleitung (Upgrade)"
+- Mit Unteraufgabe "Upgrade Odoo XX.0"
 - Öffnen Nextcloud-Ablage
 - Erstellen Drehbuch anhand Vorlagen
 
