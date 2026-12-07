@@ -23,7 +23,7 @@ Nun wie sieht das konkret aus. Eine Ergänzung zu den genannten Beispielen:
 - Für die Datenmigration lassen wir sog. Jupyter-Notebooks generieren und erhalten damit ausführbare Programme
 - Anhand unseres Snippet-Katalog kann KI die Odoo Oberfläche, Berichte und Dashboards anpassen
 
-In unseren KI-gestützten Enwicklungsprozess lösen wir Probleme, die viele KI-Modelle ausser acht lassen:
+In unseren KI-gestützten Entwicklungsprozess lösen wir Probleme, die viele KI-Modelle ausser acht lassen:
 
 **Verhindern Einsatz von Anti-Patterns**
 
