@@ -25,15 +25,15 @@ Nun wie sieht das konkret aus. Eine Ergänzung zu den genannten Beispielen:
 
 In unseren KI-gestützten Entwicklungsprozess lösen wir Probleme, die viele KI-Modelle ausser acht lassen:
 
-**Verhindern Einsatz von Anti-Patterns**
+**Engeering: Verhindern Einsatz von Anti-Patterns**
 
 Wenn LLMs Code generieren, dann liegt die Qualität des Codes im Durchschnitt. Funktional erfüllt er die Kriterien, weisst jedoch viele Qualitätsmängel auf. Erst mit der Zeit werden die Mängel spürbar. Im Kontext von KI heisst das mehr Tokens und höhere Kosten um den Code anzupassen und in Stand zu halten.
 
-**Reduktion der technischen Schulden**
+**Finanzen: Reduktion der technischen Schulden**
 
 Mit KI wird in einer Codebase mehr Code produziert als entfernt wird. Die technischen Schulden der Systeme nehmen damit rasant zu. Ideen und Impulse lassen sich mit KI ohne Prüfung und Validierung umsetzen. Wir fordern bei der Entwicklung eine Validierung des Lösungsansatzes ein und geben Anweisungen damit nur die benötigten Funktionalitäten eingebaut werden. 
 
-**Aufforderung zur technischen Review**
+**Organisation: Aufforderung zur technischen Review**
 
 KI kann (und wir nie) Verantwortung tragen können. In unserem Entwicklungsprozess bleibt alles nachvollziehbar. Es wird festgehalten wer der Author eines Prompts ist, welche Änderungen dieser Prompt gemacht hat und welche Ressourcen zur Umsetzung verwendet wurden. Der Author wird zur einer Review aufgefordert und muss die Resultate explizit bestätigen.
 
