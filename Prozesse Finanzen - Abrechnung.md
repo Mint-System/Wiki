@@ -15,8 +15,8 @@ Arbeitsschritte:
 - Filtern nach _Meine Projekte_, _Entwurf_ und letzter Monat
 - Gruppieren nach _Projekt_ und _Abrechnungsart_
 - Sortieren nach aufgewendeten Stunden
-- Aufgewendete Stunden pro Projekt prüfen
-- Einträge bei Bedarf korrigieren und validieren
+- Aufgewendete Stunden pro Projekt prüfen und bei Bedarf korrigieren
+- Die Einträge auswählen und validieren
 
 !!! tip
     Das Projekt *Support* enthält alle Zeiterfassungen aus dem Kundendienst. Der Projektmanager validiert Einträge aus allen Kundendienst-Tickets.
