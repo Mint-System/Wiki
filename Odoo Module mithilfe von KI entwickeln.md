@@ -39,9 +39,9 @@ KI kann (und wir nie) Verantwortung tragen können. In unserem Entwicklungsproze
 
 ## Vom Prototyp zum OCA-Standard
 
-Schauen wir uns die Modul-Entwicklung genauer an. Die [Modul-Architektur](https://wiki.mint-system.ch/odoo-modul-architektur/) von Odoo macht das System so erfolgreich. Das System lässt sich mit Modulen ganz einfach erweitern und anpassen. Bei der Entwicklung von Modulen geniesst man viel Freiheit. Odoo prüft lediglich das Manifest, also die Metadaten eines Moduls. Odoo prüft die Qualität des Codes nicht, entsprechend gross sind die Qualitätsunterschiede der einzelnen Module.
+Schauen wir uns die Modul-Entwicklung genauer an. Die [Modul-Architektur](https://wiki.mint-system.ch/odoo-modul-architektur/) von Odoo macht das System so erfolgreich. Das System lässt sich mit Modulen ganz einfach erweitern und anpassen. Bei der Entwicklung von Modulen geniesst man viel Freiheit. Odoo prüft lediglich das Modul-Manifest, also die Metadaten eines Moduls. Odoo prüft die Qualität des Codes nicht, entsprechend gross sind die Qualitätsunterschiede der einzelnen Module.
 
-Ähnlich wie beim 3-Druck eignet sich KI besonders gut für das Prototyping von Modulen. Für den produktiven Einsatz muss das Modul "gehärtet" werden. Mint System strebt den Qualitätsstandard der Odoo Community Association (OCA) an. Dieser gilt als Goldstandard in der Modul-Entwicklung.
+Ähnlich wie beim 3-Druck eignet sich KI besonders gut für das Prototyping von Modulen. Für den produktiven Einsatz muss das Modul "gehärtet" werden. Mint System strebt den Qualitätsstandard der Odoo Community Association (OCA) an. Dieser gilt als Goldstandard in der Qualität von Modulen.
 
 ## Setup für die KI-gestützte Modul-Entwicklung
 
