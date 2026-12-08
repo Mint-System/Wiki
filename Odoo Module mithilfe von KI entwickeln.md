@@ -7,23 +7,23 @@ title:
 
 > Wir helfen Odoo-Kunden ihre eigenen Module mit KI zu bauen.
 
-Die Art und Weise wie Odoo implementiert und erweitert wird, verändert sich aktuell in mehrere Dimensionen. Mit KI ist möglich, was bis anhin aufwändig war:
+Die Art und Weise wie Odoo implementiert und erweitert wird, verändert sich durch KI in mehreren Dimensionen. Mit KI ist möglich, was bis anhin aufwändig oder fehleranfällig war:
 
 - Ein Odoo Modul entwickeln und in Betrieb nehmen
-- Datenmigrationen nach Odoo durchführen
-- Odoo Oberfläche, Berichte und Dashboards den Bedürfnissen anpassen
+- Datenmigration nach Odoo planen und ausführen
+- ODie doo Oberfläche, Berichte und Dashboards anpassen
 
-Als Odoo Implementations-Partner hat Mint System das nötige Wissen dazu aufgebaut und verkauft es als Dienstleistung. Mit KI als Odoo Implementations-Partner wird die Rolle von Mint System in Frage gestellt.
+Als Odoo Implementations-Partner haben wir das dazu benötige Wissen aufgebaut und verkauften es als Dienstleistung. Mit KI als Odoo-Implementations-Partner wird diese Dienstleistung in Frage gestellt. Inzwischen haben wir aber konkrete Antworten wie wir mit dieser neuen Spannung umgehen wollen.
 
-Nun arbeiten wir auch intern schon länger mit KI und haben unsere Entwicklungs- sowie Implementationsprozesse dementsprechend angepasst. Vom Wissen und unserer Erfahrung im Umgang mit KI-Tools sollen unsere Kunden profitieren.
+Intern arbeiten bereits länger mit KI und haben unsere Entwicklungs- sowie Implementationsprozesse entsprechend angepasst. Von dieser Arbeitsweise und den Erfahrungen im Umgang mit KI profitieren unsere Kunden nur indirekt. In einem nächsten Schritt wollen wir Kunden befähigen, dass sie seblstständig und zielgerichtet KI-Tools einseten können.
 
-Nun wie sieht das konkret aus. Eine Ergänzung zu den genannten Beispielen:
+Hier ein paar Beispiele wie KI die Arbeit mit Odoo erleichtert:
 
 - Für die Entwicklung von Odoo Modulen erstellen wir Spezifikationen und übergeben die Implementation dem Agenten
 - Für die Datenmigration lassen wir sog. Jupyter-Notebooks generieren und erhalten damit ausführbare Programme
 - Anhand unseres Snippet-Katalog kann KI die Odoo Oberfläche, Berichte und Dashboards anpassen
 
-In unseren KI-gestützten Entwicklungsprozess lösen wir Probleme, die viele KI-Modelle ausser acht lassen:
+Machen wir aber noch einen Schritt zurück. Wir haben festgestellt, dass KI vielfältig eingesetzt werden kann, jedoch altebekannte Probleme beim unachtsamen Einsatz mit sich bringt:
 
 **Engeering: Verhindern Einsatz von Anti-Patterns**
 
