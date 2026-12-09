@@ -15,7 +15,7 @@ Die Art und Weise wie Odoo implementiert und erweitert wird, verändert sich dur
 
 Als Odoo Implementations-Partner haben wir das dazu benötige Wissen aufgebaut und verkauften es als Dienstleistung. Mit KI als Odoo-Implementations-Partner wird diese Dienstleistung in Frage gestellt. Inzwischen haben wir aber konkrete Antworten wie wir mit dieser neuen Spannung umgehen wollen.
 
-Intern arbeiten bereits länger mit KI und haben unsere Entwicklungs- sowie Implementationsprozesse entsprechend angepasst. Von dieser Arbeitsweise und den Erfahrungen im Umgang mit KI profitieren unsere Kunden nur indirekt. In einem nächsten Schritt wollen wir Kunden befähigen, dass sie seblstständig und zielgerichtet KI-Tools einseten können.
+Intern arbeiten bereits länger mit KI und haben unsere Entwicklungs- sowie Implementationsprozesse entsprechend angepasst. Von dieser Arbeitsweise und den Erfahrungen im Umgang mit KI profitieren unsere Kunden nur indirekt. In einem nächsten Schritt wollen wir Kunden befähigen, dass sie selbstständig und zielgerichtet KI-Tools einsetzen können.
 
 Hier ein paar Beispiele wie KI die Arbeit mit Odoo erleichtert:
 
