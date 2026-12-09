@@ -35,7 +35,7 @@ Mit KI wird in einer Codebase mehr Code produziert als entfernt wird. Die techni
 
 **Organisation: Aufforderung zur technischen Review**
 
-KI kann (und wir nie) Verantwortung tragen können. In unserem Entwicklungsprozess bleibt alles nachvollziehbar. Es wird festgehalten wer der Author eines Prompts ist, welche Änderungen dieser Prompt gemacht hat und welche Ressourcen zur Umsetzung verwendet wurden. Der Author wird zur einer Review aufgefordert und muss die Resultate explizit bestätigen.
+KI kann keine Verantwortung tragen. Damit Verantwortung übernehmen kann, müssen Änderungen im Entwicklungsprozess nachvollziehbar sein. Wir halten fest wer der Author eines Prompts ist, welche Änderungen dieser Prompt gemacht hat und welche Ressourcen (Model, Provider, Harness, Tokens, ...) zur Umsetzung verwendet wurden. Der Author wird zur einer Review aufgefordert und muss die Resultate bestätigen.
 
 ## Vom Prototyp zum OCA-Standard
 
