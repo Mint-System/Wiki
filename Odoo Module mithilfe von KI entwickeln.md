@@ -23,9 +23,11 @@ Hier ein paar Beispiele wie KI die Arbeit mit Odoo erleichtert:
 - Für die Datenmigration lassen wir sog. Jupyter-Notebooks generieren und erhalten damit ausführbare Programme
 - Anhand unseres Snippet-Katalog kann KI die Odoo Oberfläche, Berichte und Dashboards anpassen
 
-Machen wir aber noch einen Schritt zurück. Wir haben festgestellt, dass KI vielfältig eingesetzt werden kann, jedoch altebekannte Probleme beim unachtsamen Einsatz mit sich bringt:
+## Achtung bei der Entwicklung mit KI
 
-**Engeering: Verhindern Einsatz von Anti-Patterns**
+Machen wir aber noch einen Schritt zurück. Wir haben festgestellt, dass KI vielfältig eingesetzt werden kann, jedoch altbekannte Probleme beim unachtsamen Einsatz mit sich bringt:
+
+**Engineering: Verhindern Einsatz von Anti-Patterns**
 
 Wenn LLMs Code generieren, dann liegt die Qualität des Codes im Durchschnitt. Funktional erfüllt er die Kriterien, weisst jedoch viele Qualitätsmängel auf. Erst mit der Zeit werden die Mängel spürbar. Im Kontext von KI heisst das mehr Tokens und höhere Kosten um den Code anzupassen und in Stand zu halten.
 
@@ -45,6 +47,19 @@ Schauen wir uns die Modul-Entwicklung genauer an. Die [Modul-Architektur](https:
 
 ## Setup für die KI-gestützte Modul-Entwicklung
 
+Jetzt wird es technisch. Was genau sind diese Qualitätsstandards? Wie werden diese angewendet? Schauen wir uns das genauer an.
+
+Die OCA hat eine Vorlage für Modul-Repos <https://github.com/OCA/oca-addons-repo-template>. Diese Vorlage übernehmen wir für jede Odoo Version <https://odoo.build/Development/#update-repo-template-from-oca-repo-template>. In dieser Vorlage sind sog. Linter-Konfiguration enthalten. Linter prüfen den Code nach bestimmten Merkmalen und korrigieren diese wenn möglich. 
+
+https://github.com/Mint-System/Odoo-Apps-Server-Tools/tree/20.0
+
+https://github.com/Mint-System/Odoo-Apps-Customer-Repo
+
 ## Workflow aus Sicht des Kunden
 
+https://ansible.build/Guides/deploy-odoo-module-repo/
+
 ## Wartung aus Sicht Mint System
+
+
+
