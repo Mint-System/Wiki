@@ -240,6 +240,17 @@ if (!fs.existsSync(targetPath)) {
   fs.mkdirSync(targetPath)
 }
 
+// Remove generated markdown so deleted sources do not leave stale docs behind
+if (!firstArg || firstArg === 'all') {
+  console.log('Clean markdown files ...')
+  fs.readdirSync(targetPath).forEach((file) => {
+    if (path.extname(file) === '.md') {
+      fs.rmSync(path.join(targetPath, file), { force: true })
+    }
+  })
+  console.log('Cleaning markdown files finished.')
+}
+
 if (!firstArg || ['all', 'index'].indexOf(firstArg) >= 0) {
   // log
   console.log('Build title index ...')
