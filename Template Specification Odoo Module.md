@@ -21,8 +21,6 @@ if (plugin) {
 ```
 # Specification Module {{NAME}}
 
-- [ ] Develop "Auth Signup Firstname"
-
 Name: auth_signup_firstname\
 Depends: auth_siginup, partner_firstname\
 Version: 18.0\
