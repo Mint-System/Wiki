@@ -25,4 +25,4 @@ Schauen wir uns die Installation und Verwendung dieser Tools genauer an.
 
 ## Workflow
 
-## Anwenden
+## Hands-on (en)
