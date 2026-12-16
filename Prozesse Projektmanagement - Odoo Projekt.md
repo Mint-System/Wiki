@@ -28,7 +28,7 @@ Arbeitsschritte:
 - Erstellen Aufgaben "Projektleitung (Upgrade)"
 - Mit Unteraufgabe "Upgrade Odoo XX.0"
 - Öffnen Nextcloud-Ablage
-- Erstellen Drehbuch anhand Vorlagen
+- Erstellen Drehbuch in Doc-Ordner  gemäss Vorlage
 
 Odoo On-Premise: [[Playbook Upgrade Odoo XX.0]]\
 Odoo.sh: [[Playbook Upgrade Odoo.sh XX.0]]

@@ -60,6 +60,3 @@ https://github.com/Mint-System/Odoo-Apps-Customer-Repo
 https://ansible.build/Guides/deploy-odoo-module-repo/
 
 ## Wartung aus Sicht Mint System
-
-
-

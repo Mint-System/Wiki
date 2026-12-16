@@ -23,7 +23,7 @@ Arbeitsschritte:
 Arbeitsschritte:
 
 - Ausführen Drehbuch
-- Vorlage [[Testing Upgrade Odoo XX.0]] koieren
+- Vorlage [[Testing Upgrade Odoo XX.0]] in den Proc-Ordner kopieren und anpassen
 - Entlang den wichtigsten Workflows des Kunden erste Testfälle erfassen
 - Gleichzeitig die Testfälle validieren
 
