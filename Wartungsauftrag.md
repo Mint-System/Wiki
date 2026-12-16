@@ -3,7 +3,7 @@ kind: explain
 section: product
 ---
 
-Revision: 2024-02-14
+Revision: 2026-12-16
 
 Der Wartungsauftrag ist eine Kombination aus verschiedenen Hosting-Lösungen.
 
