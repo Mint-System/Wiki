@@ -13,13 +13,11 @@ Auswahl:
 - SEPA-Zahlungen für Gehaltsabrechnungen `hr_payroll_account_sepa`
 - HR Payroll Share `gio_payroll_custom`
 
-### Optionen aktivieren
-
-Auswahl:
+Optionen aktivieren und auswählen:
 
 - Payroll SEPA
 
-## Initialsierung
+## Konfiguration
 
 Arbeitsscrhitte:
 
@@ -36,7 +34,7 @@ Arbeitsschritte:
 - Import `hr.salary.rule.basis.csv`
 - Festlegen Lohnjournal
 
-## Implementation
+## Verwendung
 
 ### Daten importieren
 

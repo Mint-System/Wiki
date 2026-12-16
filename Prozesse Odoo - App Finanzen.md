@@ -21,8 +21,6 @@ Auswahl:
 - Management der Zahlungserinnerungen `account_followup`
 - Online Bank Statement Synchronization `account_online_synchronization`
 
-### Optionen aktivieren
-
 Navigation nach _Einstellungen > Finanzen_ und Auswahl:
 
 - Digitalisierung Dokumente
@@ -30,7 +28,7 @@ Navigation nach _Einstellungen > Finanzen_ und Auswahl:
 - Kostenrechnung
 - Budgetverwaltung
 
-## Initialisierung
+## Konfiguration
 
 Arbeitsschritte:
 
@@ -39,7 +37,7 @@ Arbeitsschritte:
 - Buchungsperiode eröffnen
 - Kontenplan übernehmen
 
-## Implementation
+## Verwendung
 
 ### Eröffnungsbuchungen erstellen
 

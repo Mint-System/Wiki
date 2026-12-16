@@ -12,9 +12,7 @@ Auswahl:
 - Stock enterprise `stock_enterprise`
 - Produkt-Ablaufdatum `product_expiry`
 
-### Optionen aktivieren
-
-Auswahl:
+Optionen aktivieren und auswählen:
 
 - Varianten
 - Mengeneinheiten

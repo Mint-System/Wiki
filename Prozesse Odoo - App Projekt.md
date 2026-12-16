@@ -17,14 +17,12 @@ Auswahl:
 - Verkauf - Projekt `sale_project`
 - Project Sales Subscription `project_sale_subscription`
 
-### Optionen aktivieren
-
 Navigieren nach _Einstellungen > Projekt_ und Auswahl:
 
 - Unteraufgaben
 - Zeiterfassung
 
-## Initialisierung
+## Konfiguration
 
 Arbeitsschritte:
 
@@ -33,7 +31,7 @@ Arbeitsschritte:
 - Import Projektvorlage von `project.project.csv`
 - Filter Archiverte-Elemente anzeigen und diese entfernen
 
-## Implementation
+## Verwendung
 
 Arbeitsschritte:
 

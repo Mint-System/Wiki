@@ -5,7 +5,7 @@ section: process
 
 Installation Modul Odoo Direct Print `print_node_base`.
 
-## Initialisierung
+## Konfiguration
 
 Arbeitsschritte:
 
@@ -13,7 +13,7 @@ Arbeitsschritte:
 - Zahlungsmittel hinterlegen
 - App-Lizenz kaufen
 
-## Implementation
+## Verwendung
 
 Arbeitsschritte:
 

@@ -14,8 +14,6 @@ Auswahl:
 - Maintenance - MRP `mrp_maintenance`
 - MRP II Expirey `mrp_workorder_expiry`
 
-### Optionen aktivieren
-
-Auswahl:
+Optionen aktivieren und auswählen:
 
 - Arbeitsaufträge

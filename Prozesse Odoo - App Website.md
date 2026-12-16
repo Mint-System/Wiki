@@ -13,8 +13,6 @@ Auswahl:
 - Digitale Produkte `website_sale_digital`
 - eCommerce Subscription `website_sale_subscription`
 
-### Optionen aktivieren
-
 Navigieren nach _Einstellungen > Allgemeine Einstellungen > Integration_ und Auswahl:
 
 - Unsplash Bilder Galerie
@@ -25,7 +23,7 @@ Navigieren nach _Einstellungen > Website > Website_ und Auswahl:
 
 Theme installieren: _Einstellungen > Website > Pick a Theme_.
 
-## Initialisierung
+## Konfiguration
 
 Arbeitsschritte:
 
@@ -33,7 +31,7 @@ Arbeitsschritte:
 - Produkte, Kategorien und Preislisten erfassen
 - Allgemeine Geschäftsbedingungen hinterlegen
 
-## Implementation
+## Verwendung
 
 Arbeitsschritte:
 

@@ -5,7 +5,7 @@ section: process
 
 Installation Modul Abwesenheit `hr_holidays`.
 
-## Initialisierung
+## Konfiguration
 
 Arbeitsschritte:
 

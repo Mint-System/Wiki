@@ -3,32 +3,16 @@ section: template
 kind: reference
 ---
 
-Installation von APPNAME.
+Installation von ==App==.
 
 ## Installation
 
-Vorgehen zur Installation der Erweiterung.
+==Vorgehen zur Installation der Erweiterung.==
 
-### Optionen aktivieren
+## Konfiguration
 
-Die Optionen aus den Erweiterungen aktivieren.
+==Arbeitschritte damit die App funktionsfähig ist.==
 
-## Initialisierung
+## Verwendung
 
-Arbeitschritte damit die App funktionsfähig ist.
-
-### Unteraufgaben
-
-Arbeitsschritte zur Ausführung der Unteraufgabe.
-
-## Implementation
-
-Kundenspezifische Anpassungen umsetzen.
-
-### Unteraufgaben
-
-Areitsschritte zur Ausführung der Unteraufgabe.
-
-## Administration
-
-Arbeitsschritte zur Verwaltung der App.
+==Arbeitsschritte zur verwendung der App.==

@@ -5,7 +5,7 @@ section: process
 
 Installation Modul Odoo Personal `hr`.
 
-## Implementation
+## Verwendung
 
 Arbeitsschritte:
 

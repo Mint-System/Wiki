@@ -14,15 +14,13 @@ Auswahl:
 - Sales Timesheet: Invoicing `sale_timesheet_enterprise`
 - Chance zu Angebot `sale_crm`
 
-### Optionen aktivieren
-
 Navigieren nach _Einstellungen > Verkäufe_ und Auswahl:
 
 - Mengeneinheiten
 - Produktvarianten
 - Produktkonfigurator
 
-## Initialisierung
+## Konfiguration
 
 Arbeitsschritte:
 
