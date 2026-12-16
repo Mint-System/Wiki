@@ -10,4 +10,4 @@ kind: reference
 [[Input - Odoo Projekte und Zeiterfassung]]\
 [[Input - Mentale Selbstfürsorge]]\
 [[Input - prompt md und Pi]]\
-[[Input - Ghostty, tmux und Zsh]]
+[[Input - Ghostty, tmux, Zsh und Helix]]

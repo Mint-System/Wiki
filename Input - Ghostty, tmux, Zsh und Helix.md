@@ -1,5 +1,5 @@
 ---
-title: Input - Ghostty, tmux und Zsh
+title: Input - Ghostty, tmux, Zsh und Helix
 section: training
 kind: tutorial
 ---
