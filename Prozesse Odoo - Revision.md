@@ -9,33 +9,14 @@ Bereitstellung einer Odoo Revision.
 
 Arbeitsschritte:
 
-- Aufrufen Docker Tag <https://hub.docker.com/_/odoo/tags> mit ausgewählter Odoo Version
-- Neuster Release-Tag notieren
-- Neue Revisionen mit Odoo Build erstellen
+- Gemäss <https://odoo.build/Development/#create-odoo-revision> eine neue Odoo Revision erstellen
+- Dokumentationen mit neuer Odoo Revision aktualisieren
 
 ```bash
-revision="20261123"
-
-# Create revisions
-while IFS= read -r version; do
-    [[ -z "$version" ]] && continue
-    echo "Create revision: $version.$revision"
-    task checkout "$version"
-    task create-revision "$version.$revision"
-    git add --all
-    task commit-and-push-revision "$version.$revision"
-done < <(task list-versions | sed '/13.0/d' | sed '/14.0/d')
-```
-
-- Dokumentationen mit Odoo Revisionen aktualisieren
-
-```bash
-OLD="20261112"
-NEW="20261123"
+OLD="20261123"
+NEW="20261215"
 
 sed -i "s/$OLD/$NEW/g" ~/Odoo-Build/images/odoo/README.md
 sed -i "s/$OLD/$NEW/g" ~/Kubernetes-Build/task
 sed -i "s/$OLD/$NEW/g" ~/Kubernetes-Build/test_gitops/knd/default/odoo/values.yaml
 ```
-
-- Dokumentation der Odoo Revisionen mit `task update-revisions-doc` generieren
