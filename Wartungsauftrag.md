@@ -34,7 +34,3 @@ Die Intervalle aus dem Leistungsbeschrieb definieren sich wie folgt:
 - **Laufend**: Diese Aufgaben werden automatisch und durchgehend ausgeführt.
 - **Geplant**: Diese Aufgaben werden einmal im Monat durchgeführt.
 - **Ungeplant**: Diese Aufgaben werden manuell und nach Bedarf ausgeführt.
-
-## Koordination
-
-Bestimmte Aufgaben erfordern eine Koordination zwischen Mint System und Kunden: [[Koordination Wartung]].
