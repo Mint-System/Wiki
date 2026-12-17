@@ -1,4 +1,5 @@
 ---
+kind: explain
 section: organisation
 ---
 

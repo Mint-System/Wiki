@@ -1,5 +1,6 @@
 ---
 section: organisation
+kind: reference
 ---
 
 Mint System Produktentwicklung.

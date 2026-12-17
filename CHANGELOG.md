@@ -1,3 +1,8 @@
+---
+kind: reference
+section: meta
+---
+
 # Changelog
 
 All notable changes to this project will be documented in this file.
@@ -20,3 +25,4 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 - Site logo and favicon now use the Mint System logo `docs/assets/logo.svg`.
 - `.gitignore` keeps the Zensical static assets (`docs/assets/`, `docs/javascripts/`, `docs/stylesheets/`) tracked, since the deploy pod skips the scaffold.
+- All entries in `bases/WIP Entries Missing Metadata.base` now carry `kind` and `section`. `kind` follows Diátaxis, `section` reuses the existing 24-value vocabulary. Only missing fields were added; `prompt.md` is tagged `kind: template`, `section: meta`.

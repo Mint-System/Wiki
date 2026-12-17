@@ -1,4 +1,6 @@
 ---
+kind: reference
+section: infrastructure
 ---
 
 Als Teil der Managed Server Dienstleistung erfolgt die Konfiguration und Bereitstellung verschiedener Applikationen.

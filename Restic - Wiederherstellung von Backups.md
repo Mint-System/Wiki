@@ -1,5 +1,6 @@
 ---
 kind: howto
+section: dev
 ---
 
 In diesem Dokument wird das Vorgehen zur Wiederherstellung aus einem Backup beschrieben.

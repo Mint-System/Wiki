@@ -1,5 +1,6 @@
 ---
 section: infrastructure
+kind: reference
 ---
 
 Mail-Hosting ist bei [[Infomaniak]].

@@ -1,4 +1,6 @@
 ---
+kind: explain
+section: dev
 ---
 
 Die Odoo.sh Verwaltungsplattform ist eng mit dem [[GitHub]] Repository gekoppelt.

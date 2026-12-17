@@ -1,5 +1,7 @@
 ---
 website: https://www.jenkins.io/
+kind: reference
+section: dev
 ---
 
 Weiterführende Links:

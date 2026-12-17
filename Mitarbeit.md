@@ -1,4 +1,6 @@
 ---
+kind: reference
+section: organisation
 ---
 
 > Wie können Dritte und Mitarbeiter der [[Mint System GmbH]] diese Wissensdatenbank bearbeiten?

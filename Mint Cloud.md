@@ -1,4 +1,5 @@
 ---
+kind: reference
 section: project
 website: https://www.mint-cloud.ch/
 ---

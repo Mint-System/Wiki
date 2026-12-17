@@ -1,5 +1,6 @@
 ---
 kind: explain
+section: organisation
 ---
 
 Geschäftsbeziehungen der Mint System.

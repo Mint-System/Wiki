@@ -1,0 +1,22 @@
+views:
+  - type: table
+    name: Table
+    filters:
+      and:
+        - file.ext == "md"
+        - file.size <= 140
+        - '!file.name.endsWith("excalidraw")'
+        - '!file.name.endsWith("base")'
+    order:
+      - file.name
+      - kind
+      - section
+      - file.size
+      - file.backlinks
+    sort:
+      - property: file.backlinks
+        direction: ASC
+      - property: file.name
+        direction: ASC
+    columnSize:
+      file.name: 610

@@ -1,4 +1,6 @@
 ---
+kind: reference
+section: meta
 ---
 
 ## 2024-12-04

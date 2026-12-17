@@ -1,5 +1,6 @@
 ---
 section: organisation
+kind: reference
 ---
 
 Siehe [[Prozesse Personal]].

@@ -1,6 +1,7 @@
 ---
 lang: en
 kind: howto
+section: dev
 ---
 
 ## Resolve rebase conflicts

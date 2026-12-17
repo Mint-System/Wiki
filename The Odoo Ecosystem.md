@@ -1,4 +1,6 @@
 ---
+kind: explain
+section: term
 ---
 
 ## Presentation - The Odoo Ecosystem

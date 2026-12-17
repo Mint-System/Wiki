@@ -1,4 +1,6 @@
 ---
+kind: reference
+section: organisation
 ---
 
 Saldosteuersätze ab 1. Januar 2025:

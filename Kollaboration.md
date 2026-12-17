@@ -1,5 +1,6 @@
 ---
 section: organisation
+kind: reference
 ---
 
 Wie wir mit [[Partner]] zusammenarbeiten.

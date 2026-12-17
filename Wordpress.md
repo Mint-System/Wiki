@@ -1,6 +1,7 @@
 ---
 kind: reference
 website: https://wordpress.org/
+section: product
 ---
 
 Weiterführende Links: [[Wordpress Handbook]]

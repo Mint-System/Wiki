@@ -1,6 +1,6 @@
 ---
 section: blog
-kind:
+kind: explain
 draft: true
 title:
 ---

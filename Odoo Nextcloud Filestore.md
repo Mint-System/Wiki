@@ -1,4 +1,6 @@
 ---
+kind: howto
+section: dev
 ---
 
 A good example of how Odoo attachments can be stored externally: https://github.com/camptocamp/odoo-cloud-platform/tree/16.0/attachment_s3

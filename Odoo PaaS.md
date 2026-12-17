@@ -1,4 +1,6 @@
 ---
+kind: explain
+section: product
 ---
 
 This a vision for the Odoo Plattform as a Service.

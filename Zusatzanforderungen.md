@@ -1,4 +1,6 @@
 ---
+kind: explain
+section: methodology
 ---
 
 Lücken zwischen den System- und den Geschäftsprozessen werden als Zusatzanforderungen festgehalten.

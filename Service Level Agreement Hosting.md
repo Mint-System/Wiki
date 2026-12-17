@@ -1,4 +1,6 @@
 ---
+kind: reference
+section: policy
 ---
 
 Revision: 2024-01-04

@@ -1,3 +1,4 @@
 ---
 kind: explain
+section: project
 ---

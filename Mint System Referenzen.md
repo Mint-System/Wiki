@@ -1,4 +1,6 @@
 ---
+kind: reference
+section: organisation
 ---
 
 Die Kundenreferenzen werden unserer Website dargestellt: https://www.mint-system.ch/referenzen

@@ -1,4 +1,6 @@
 ---
+kind: howto
+section: communication
 ---
 
 Statt Visitenkarten haben wir QR-Codes.

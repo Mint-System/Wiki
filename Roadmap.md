@@ -1,4 +1,6 @@
 ---
+kind: reference
+section: organisation
 ---
 
 Was für die Produkte und Dienstleistung von Mint System ansteht.

@@ -1,4 +1,6 @@
 ---
+kind: reference
+section: organisation
 ---
 
 Mint System ist auf diesen Plattformen vertreten:

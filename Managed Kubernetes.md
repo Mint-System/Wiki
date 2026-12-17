@@ -1,4 +1,6 @@
 ---
+kind: reference
+section: infrastructure
 ---
 
 | Anbieter       | Produkt                         |

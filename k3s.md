@@ -1,6 +1,8 @@
 ---
 lang: en
 website: https://k3s.io/
+kind: reference
+section: technology
 ---
 
 Lightweight Kubernetes.

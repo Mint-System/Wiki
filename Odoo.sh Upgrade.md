@@ -1,5 +1,7 @@
 ---
 lang: en
+kind: howto
+section: process
 ---
 
 [[Odoo.sh]] provides a custom workflow to execute the upgrade process.

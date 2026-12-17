@@ -1,5 +1,6 @@
 ---
 kind: reference
+section: dev
 ---
 
 Install `auth_oidc` module.

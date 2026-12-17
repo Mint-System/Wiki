@@ -2,6 +2,7 @@
 kind: reference
 lang: en
 website: https://www.odoo.com/de_DE/security-report
+section: product
 ---
 
 Responsible disclosure policy for Odoo security vulnerabilities.

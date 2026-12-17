@@ -1,5 +1,6 @@
 ---
 kind: reference
+section: infrastructure
 ---
 
 Every cluster available in the Mint Cloud should be accessible with a three letter subdomain.

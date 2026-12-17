@@ -1,6 +1,7 @@
 ---
 lang: en
 kind: reference
+section: process
 ---
 
 With the [[Odoo Enterprise Edition]] customer have access to the [[Odoo Upgrade Service]].

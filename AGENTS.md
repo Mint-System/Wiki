@@ -1,3 +1,8 @@
+---
+kind: reference
+section: meta
+---
+
 # AGENTS.md
 
 This file has been created from `$HOME/taskfile.build/AGENTS.md.template`.

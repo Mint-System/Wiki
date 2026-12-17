@@ -1,4 +1,6 @@
 ---
+kind: howto
+section: dev
 ---
 
 ## Vorbereitung

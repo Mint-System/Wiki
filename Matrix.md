@@ -1,5 +1,7 @@
 ---
 website: https://matrix.org/
+kind: explain
+section: communication
 ---
 
 Protokoll für dezentrale Kommunikation.

@@ -1,5 +1,7 @@
 ---
 website: https://www.thunderbird.net
+kind: reference
+section: tool
 ---
 
 ## Extensions

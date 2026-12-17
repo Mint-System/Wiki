@@ -1,4 +1,6 @@
 ---
+kind: explain
+section: methodology
 ---
 
 Orientiert sich sich an der [[Gap-Analyse]].

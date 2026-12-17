@@ -1,6 +1,7 @@
 ---
 kind: reference
 website: https://joinmastodon.org/
+section: communication
 ---
 
 Wir empfehlen die Instanz [[Fosstodon]].

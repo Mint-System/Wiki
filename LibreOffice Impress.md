@@ -1,4 +1,6 @@
 ---
+kind: reference
+section: tool
 ---
 
 ## Update slide master

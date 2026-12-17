@@ -1,5 +1,7 @@
 ---
 website: https://www.terraform.io/
+kind: reference
+section: dev
 ---
 
 Infrastruktur automatisiert bereitstellen.

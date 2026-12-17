@@ -1,6 +1,7 @@
 ---
 kind: reference
 repository: https://github.com/mbnuqw/sidebery
+section: tool
 ---
 
 ## Export panels and tabs

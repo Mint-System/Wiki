@@ -1,5 +1,6 @@
 ---
 section: organisation
+kind: explain
 ---
 
 In diesem Artikel werden verschiedene Formen der Zusammenarbeit betrachtet.

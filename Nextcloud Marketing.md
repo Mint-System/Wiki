@@ -1,4 +1,6 @@
 ---
+kind: reference
+section: organisation
 ---
 
 Marketinginhalte für Nextcloud.

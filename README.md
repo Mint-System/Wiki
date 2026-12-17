@@ -1,5 +1,6 @@
 ---
 kind: explain
+section: meta
 ---
 
 [![deploy-docs](https://github.com/Mint-System/Wiki/actions/workflows/deploy-docs.yml/badge.svg)](https://github.com/Mint-System/Wiki/actions/workflows/deploy-docs.yml) [![matrix-badge](https://matrix.to/img/matrix-badge.svg)](https://matrix.to/#/#allgemein:mint-system.ch)

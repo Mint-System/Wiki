@@ -1,4 +1,6 @@
 ---
+kind: explain
+section: product
 ---
 
 ## Input

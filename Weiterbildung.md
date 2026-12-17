@@ -1,5 +1,6 @@
 ---
 kind: explain
+section: organisation
 ---
 
 Mitarbeitende bilden sich laufen "on-the-job" weiter.

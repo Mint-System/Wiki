@@ -1,4 +1,6 @@
 ---
+kind: reference
+section: project
 ---
 
 Die Mint System betreibt für Kunden [[Odoo.sh]] Projekte.

@@ -1,5 +1,7 @@
 ---
 website: https://restic.net/
+kind: reference
+section: tool
 ---
 
 Infomaniak Domains:

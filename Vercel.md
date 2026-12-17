@@ -1,5 +1,7 @@
 ---
 website: https://vercel.com/mint-system
+kind: reference
+section: vendor
 ---
 
 Mit Vercel verwaltet Mint System die DNS-Einträge, Domains und statische Websites.

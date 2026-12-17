@@ -1,5 +1,6 @@
 ---
 kind: reference
+section: meta
 ---
 
 [Diátaxis](https://diataxis.fr/) ist ein Framework Dokumentationssysteme. Es unterteilt Dokumentationen in vier Typen. Die vier Typen erfüllen unterschiedliche Anforderungen und haben bestimmten Zweck.

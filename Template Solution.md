@@ -1,4 +1,6 @@
 ---
+kind: template
+section: template
 ---
 
 --- Template Weely

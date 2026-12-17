@@ -1,4 +1,6 @@
 ---
+kind: reference
+section: organisation
 ---
 
 Die Mint System (CHE-150.248.608 MWST) verrechnet die Mehrwertsteuer mittels dem Saldosteuersatz (SSS) über folgende Abrechnungsmodalitäten:

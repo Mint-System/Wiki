@@ -1,4 +1,6 @@
 ---
+kind: reference
+section: infrastructure
 ---
 
 Wir setzen auf diese Hosting Provider:

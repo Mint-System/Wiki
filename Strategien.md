@@ -1,3 +1,4 @@
 ---
 section: organisation
+kind: reference
 ---
