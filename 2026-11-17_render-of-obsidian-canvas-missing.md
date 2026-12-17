@@ -1,5 +1,5 @@
 ---
-commit_ref: 79f778c44b0c9e739a0dbbf9b69aea441fa65644
+commit_ref: ccbdd464b5f5063d2c1815475560f6e3a0daa27c
 title: "Render of Obsidian Canvas missing"
 author: "Janik von Rotz <login@janikvonrotz.ch>"
 session_id: 01a1e932-6b44-7194-821b-7e9211ef6d40
