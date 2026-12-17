@@ -1,4 +1,6 @@
 ---
+kind: explain
+section: communication
 ---
 
 Mint System unterstützt die Verbindung von Odoo mit verschiedenen Login-Systemen. Dazu gehören:

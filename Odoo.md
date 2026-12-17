@@ -23,6 +23,7 @@ Odoo besteht im wesentlichen aus der [[Odoo Community Edition]] und der [[Odoo E
 - [[Odoo Lifecycle]]
 - [[Odoo KI]]
 - [[Odoo Modul-Architektur]]
+- [[Odoo Login Integration]]
 
 ## Entwicklung und Upgrade
 
@@ -43,6 +44,7 @@ Odoo besteht im wesentlichen aus der [[Odoo Community Edition]] und der [[Odoo E
 - [[Odoo Modul]]
 - [[Odoo Berichte]]
 - [[Odoo Project Collaboration]]
+- [[Odoo Continuous Delivery]]
 
 ## Infrastruktur
 
