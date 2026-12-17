@@ -19,4 +19,4 @@ Der OAuth Zugriff ist für Apps und Mobilgeräte eingeschränkt. Nach Bedarf kan
 
 In Odoo 14 steht die Funktion standardmässig zur Verfügung: <https://www.odoo.com/documentation/user/14.0/general/auth/2fa.html>
 
-Für Odoo leider nicht. Es sind einige Apps für eine [[One Time Password Authentication]] mit dem Google-Authenticator verfügbar.
+Für Odoo leider nicht. Es sind einige Apps für eine _One Time Password Authentication (OTP)_ mit dem Google-Authenticator verfügbar.

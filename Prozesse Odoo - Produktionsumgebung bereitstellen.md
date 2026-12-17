@@ -3,7 +3,7 @@ kind: howto
 section: process
 ---
 
-Auf der [[Odoo Produktionsumgebung]] arbeitet der Kunde. Diese Umgebung muss immer verfügbar und gesichert sein.
+Auf der Odoo Produktionsumgebung arbeitet der Kunde. Diese Umgebung muss immer verfügbar und gesichert sein.
 
 ## Installation
 

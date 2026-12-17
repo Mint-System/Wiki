@@ -1,4 +1,0 @@
----
-section: process
-kind: howto
----

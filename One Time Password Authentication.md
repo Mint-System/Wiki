@@ -1,4 +1,0 @@
----
-kind: reference
-section: term
----

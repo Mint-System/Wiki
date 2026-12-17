@@ -12,7 +12,6 @@ Themen:
 - [[Produktentwicklung]]
 - [[Vision]]
 - [[Ziele]]
-- [[Strategien]]
 - [[Kollaboration]]
 - [[Personal]]
 - [[Finanzen]]

@@ -25,13 +25,17 @@ Odoo besteht im wesentlichen aus der [[Odoo Community Edition]] und der [[Odoo E
 - [[Odoo Modul-Architektur]]
 - [[Odoo Login Integration]]
 
-## Entwicklung und Upgrade
+## Update und Upgrade
 
-- [[Odoo Zertifizierung]]
 - [[Odoo Update]]
 - [[Odoo Upgrade]]
 - [[Odoo Enterprise Upgrade]]
 - [[Odoo Community Upgrade]]
+- [[Odoo Revisionen]]
+
+## Entwicklung
+
+- [[Odoo Zertifizierung]]
 - [[Odoo Sicherheit]]
 - [[Odoo Eigenentwicklungen]]
 - [[Odoo Module Testing]]

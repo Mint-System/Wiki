@@ -13,8 +13,7 @@ Stellen werden hier ausgeschrieben:
 
 [[Support Engineer]]\
 [[Open Source Expert]]\
-[[Chief Operating Officer]]\
-[[Marketing-Kommunikation & Verkauf]]
+[[Chief Operating Officer]]
 
 ## Anforderungen, Aufgaben, Kompetenzen
 

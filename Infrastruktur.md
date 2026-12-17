@@ -21,3 +21,4 @@ Beinhaltet:
 - [[Nix]]
 - [[Virtualisierung]]
 - [[Domains]]
+- [[Arbeitsplatz]]

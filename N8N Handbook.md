@@ -1,6 +1,0 @@
----
-kind: howto
-section: handbook
----
-
-

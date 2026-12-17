@@ -14,7 +14,6 @@ Hier entstehen neue Blog-Posts:
 - [[Mythen über Open Source]]
 - [[Zahlen zum Unternehmen]]
 - [[Odoo Monitoring mit Prometheus und Grafana]]
-- [[Lizenzmanagement mit Odoo]]
 - [[URec-Team]]
 - [[Odoo mit ihrer Bank verbinden]]
 - [[Ausfall Amazon AWS und Microsoft Azure]]

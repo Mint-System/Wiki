@@ -3,7 +3,7 @@ kind: howto
 section: process
 ---
 
-Beschreibt wie man eine [[Odoo Demoumgebung]] bereitstellt.
+Beschreibt wie man eine Odoo Demoumgebung bereitstellt.
 
 ## Demoumgebung erstellen
 
