@@ -15,6 +15,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 - Mint System GmbH button in the navigation, styled with `docs/stylesheets/style.css`.
 - Plausible analytics for `wiki.mint-system.ch` in `docs/javascripts/extra.js`.
+- `bases/WIP Entries Without Content.base` lists notes with an empty body. Notes with only a `website` or `repository` property are treated as link stubs and excluded.
 
 ### Fixed
 
