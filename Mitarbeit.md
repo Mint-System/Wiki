@@ -17,7 +17,7 @@ Die folgenden Dateien gehören zum Obsidian Projekt:
 * [[Accounts.base]]
 * [[Anleitungen.base]]
 * [[Begriffe.base]]
-* [[Blog.base]]
+* [[Blog Posts.base]]
 * [[Dienstleistung.base]]
 * [[Draft Entries.base]]
 * [[Handbücher.base]]
